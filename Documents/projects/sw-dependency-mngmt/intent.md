@@ -4,38 +4,41 @@
 
 Build a tool that supports the effective management of dependencies across software development and delivery.
 
+## Definition
+
+A **dependency** is a commitment between teams: one team (the provider) delivers a component, API or feature that another team (the consumer) needs, by an agreed date on a specific environment.
+
 ## Problem
 
-To deliver software, on a medium to large organization, we have features spreaded between diferent teams or diferent software providers.
-It's crutial to have a clear view of the current dependencies and simulate the impact of not having them solved when is expected to.
+To deliver software in a medium to large organization, features are spread between different teams or different software providers.
+It's crucial to have a clear view of the current dependencies and to simulate the impact of not having them solved when expected.
 Without a clear view of them, teams struggle with:
 
 - Not knowing what a project actually depends on, directly and transitively
-- Outdated or unmaintained dependencies
 - Version drift between projects, environments or teams
 - Risky upgrades that break builds or releases
-- Delivering software components or applications that are dependent of other components or APIs from other contributors/teams
-
+- Delivering software components or applications that depend on other components or APIs from other contributors/teams
 
 ## Goals
 
 - Give a clear, up-to-date inventory of dependencies per project
-- Manage the updates of the dependencies, ensuring Audit and Traceability
-- Make risk visible: outdated, vulnerable, unmaintained, incompatible licence
+- Manage the updates of the dependencies, ensuring audit and traceability
+- Make delivery risk visible
 - Support safe, repeatable upgrades
+- Create what-if scenarios simulating the delay of delivering a dependency
 - Fit into the delivery process (for example CI/CD checks) rather than sit beside it
 
 ## Non-goals (for now)
 
-- Creating What-If scenarios simulating the delay of delivering a dependency
+- Package-level analysis of libraries (outdated, vulnerable or unmaintained packages, licence checks)
 
 ## Users
 
-- Project Managers that add Dependencies and purpose an expected delivery date for that dependency
-- Project Managers that accept those Dependencies and commit to a specific date on a specific environmen 
+- Project Managers who add dependencies and propose an expected delivery date for each one
+- Project Managers who accept those dependencies and commit to a specific date on a specific environment
 - Team leads and release managers who need to judge delivery risk
 - Security and compliance reviewers (to be confirmed)
-- A Dependency Manager role that is responsable for oversee the whole process and report  
+- A Dependency Manager role, responsible for overseeing the whole process and reporting
 
 ## Open questions
 
@@ -46,4 +49,4 @@ Without a clear view of them, teams struggle with:
 
 ## Success looks like
 
-A team can see all dependencies they have on their projects as well as where they have also other dependee teams dependent on them.
+A team can see all dependencies they have on their projects, as well as the other teams that depend on them.
